@@ -10,7 +10,7 @@ revisar reglas de negocio, decisiones, arquitectura o QA.
 
 | Página | Contenido |
 |---|---|
-| [1.1 Visión y objetivos](producto/01-vision-objetivos) | Propósito, énfasis y evolución del proyecto |
+| [1.1 Visión y objetivos](1.1 Visión y objetivos) | Propósito, énfasis y evolución del proyecto |
 | [1.2 Alcance del MVP](02-alcance-mvp.md) | CUs dentro, fuera y candidatos a MVP-2 |
 | [1.3 Glosario del dominio](03-glosario.md) | Términos del negocio y su definición |
 | [1.4 Actores y sistemas externos](04-actores-y-sistemas.md) | Quién accede, quién no y qué servicios externos se usan |
