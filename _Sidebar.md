@@ -1,4 +1,4 @@
-# 🏠 CONNECT RURAL
+# 🏠 CONNECT RURAL(Home)
 
 ---
 
