@@ -1,4 +1,5 @@
-📘 Producto
+#📘 Producto
+
 Esta sección reúne la definición funcional de CONNECT RURAL: qué es el sistema,
 para quién está pensado, qué alcance tiene el MVP y qué casos de uso lo componen.
 
