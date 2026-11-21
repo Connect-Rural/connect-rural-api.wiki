@@ -45,8 +45,8 @@ evolución futura hacia un modelo **SaaS multi-comunidad**.
 
 | Área | Qué encontrarás |
 |---|---|
-| 📘 [Producto](producto/README.md) | Visión, alcance, glosario, actores, catálogo de CUs |
-| 📏 [Reglas de negocio](reglas-de-negocio/README.md) | Comportamientos aprobados y restricciones funcionales |
+| 📘 [Producto](producto) | Visión, alcance, glosario, actores, catálogo de CUs |
+| 📏 [Reglas de negocio](producto/reglas-de-negocio) | Comportamientos aprobados y restricciones funcionales |
 | ⚖️ [Decisiones](decisiones/README.md) | Registro de decisiones cerradas y abiertas |
 | 🔐 [Modelo RBAC](rbac/README.md) | Permisos atómicos, roles, reglas de autorización |
 | 🔗 [Matriz de dependencias](dependencias/README.md) | Relaciones entre CUs y verificación QA |
