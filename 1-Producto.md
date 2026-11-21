@@ -11,7 +11,7 @@ revisar reglas de negocio, decisiones, arquitectura o QA.
 | Página | Contenido |
 |---|---|
 | [1.1 Visión y objetivos](1.1-visión-y-objetivos) | Propósito, énfasis y evolución del proyecto |
-| [1.2 Alcance del MVP](02-alcance-mvp.md) | CUs dentro, fuera y candidatos a MVP-2 |
+| [1.2 Alcance del MVP](1.2-alcance-mvp) | CUs dentro, fuera y candidatos a MVP-2 |
 | [1.3 Glosario del dominio](03-glosario.md) | Términos del negocio y su definición |
 | [1.4 Actores y sistemas externos](04-actores-y-sistemas.md) | Quién accede, quién no y qué servicios externos se usan |
 | [1.5 Taxonomía de estados y dependencias](05-taxonomia-estados-dependencias.md) | Cómo se clasifica un CU y qué tipos de dependencia existen |
