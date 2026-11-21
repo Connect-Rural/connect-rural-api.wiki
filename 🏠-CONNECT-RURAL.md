@@ -1,4 +1,3 @@
-# 🏠 CONNECT RURAL
 
 > **Sistema de gestión comunitaria, administrativa y financiera.**
 > Centraliza el registro y seguimiento de operaciones administrativas y financieras
