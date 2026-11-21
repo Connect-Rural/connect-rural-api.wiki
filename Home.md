@@ -35,7 +35,7 @@ evolución futura hacia un modelo **SaaS multi-comunidad**.
 | **Consulta** | 021 · Reportes e historial |
 
 > **Fuera del MVP:** 002, 015, 016, 024, 026.
-> **Candidatos a mover a MVP-2 si el cronograma aprieta:** 014, 018, 019, 021, 025.
+> **Candidatos a mover a MVP-2 si el alcance aprieta:** 014, 018, 019, 021, 025.
 
 📄 [Ver catálogo completo de casos de uso →](producto/catalogo-casos-de-uso.md)
 
@@ -55,29 +55,38 @@ evolución futura hacia un modelo **SaaS multi-comunidad**.
 | 🔌 [API](api/README.md) | Contratos, endpoints, permisos y errores |
 | 💻 [Desarrollo](desarrollo/README.md) | Instalación, convenciones y repositorios |
 | ✅ [QA](qa/README.md) | Casos de prueba, validación y evidencias |
-| 📅 [Planificación](planificacion/README.md) | Backlog, hitos, dependencias y bloqueos |
+| 📅 [Planificación](planificacion/README.md) | Backlog (referencia), hitos, dependencias y bloqueos |
 | 📝 [Changelog](changelog/README.md) | Historial de versiones y cambios |
 
 ---
 
-## 📌 Estado actual del proyecto
+## 📌 Estado de la documentación
 
 - **Fase:** definición, consolidación funcional y preparación de la implementación del MVP.
 - **Versión documental vigente:** Catálogo de casos de uso **v0.5** (21/11/2026).
-- **Decisiones cerradas:** 7 (semana 1).
-- **Decisiones abiertas:** 10 (semanas 2–3).
+- **Decisiones cerradas:** 7.
+- **Decisiones abiertas:** 10.
 - **CUs dentro del MVP:** 21 · **Fuera:** 5.
 
 > ⚠️ **La existencia de una especificación no implica que su implementación esté terminada.**
-> Consulta la [planificación](planificacion/README.md) para el estado actualizado.
+> El avance se refleja con evidencia verificable: requisitos documentados, decisiones
+> registradas, artefactos técnicos, pruebas y entregables. Para el seguimiento operativo,
+> consulta el board/backlog externo enlazado en [Planificación](planificacion/README.md).
 
-### 🔓 Decisiones que desbloquean trabajo inmediato (semana actual)
+### 🔓 Decisiones abiertas que bloquean fichas de CU
 
 | Decisión | Impacta | Dueño |
 |---|---|---|
 | DEC-001 · Liquidación cooperación con recargos | 006, 007 | Producto + Tesorería |
 | DEC-002 · Pagos de multas | 009 | Producto + Tesorería |
 | DEC-006 · Recargos, periodicidades, calendario | 004, 005, 007 | Tesorería + Producto |
+| DEC-007 · Cortes | 020 | Producto |
+| DEC-008 · Campos de habitante | 003 | Producto |
+| DEC-009 · Catálogo de multas | 001, 010 | Producto |
+| DEC-010 · Personas externas | 001, 011 | Producto |
+| DEC-011 · Bitácora | 025 | Producto + TI |
+| DEC-012 · Reportes del MVP | 021 | Producto + Operaciones |
+| DEC-013 · Documentos | 017 | Producto |
 
 📄 [Ver todas las decisiones abiertas →](decisiones/abiertas.md)
 
@@ -128,7 +137,7 @@ evolución futura hacia un modelo **SaaS multi-comunidad**.
 
 - Frontend: *[pendiente de enlace]*
 - Backend: *[pendiente de enlace]*
-- Backlog del MVP: *[pendiente de enlace]*
+- Backlog del MVP: *[enlace al board externo]*
 - Registro de decisiones: [sección Decisiones](decisiones/README.md)
 
 ---
